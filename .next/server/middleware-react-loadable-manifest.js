@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\onboard\\\\page.tsx -> @/lib/stellar/sdk\":{\"id\":\"app\\\\onboard\\\\page.tsx -> @/lib/stellar/sdk\",\"files\":[]},\"lib\\\\offline\\\\wallet.ts -> @/lib/crypto/encryption\":{\"id\":\"lib\\\\offline\\\\wallet.ts -> @/lib/crypto/encryption\",\"files\":[]}}"
